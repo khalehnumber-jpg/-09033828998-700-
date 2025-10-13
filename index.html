@@ -201,6 +201,88 @@
   <footer>
     © 2025 مرکز خدمات و پشتیبانی | طراحی با ❤️ توسط شما
   </footer>
+  <!-- گالری پاپ‌آپ -->
+<style>
+  /* پس‌زمینه شیشه‌ای تیره */
+  #imageModal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.8);
+    backdrop-filter: blur(6px);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+
+  /* عکس بزرگ شده */
+  #imageModal img {
+    max-width: 90vw;
+    max-height: 80vh;
+    border-radius: 20px;
+    border: 3px solid rgba(255,255,255,0.3);
+    box-shadow: 0 0 30px rgba(255,255,255,0.2);
+    animation: pop 0.3s ease-in-out;
+  }
+
+  /* دکمه بستن */
+  #imageModal button {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    background: rgba(255,255,255,0.2);
+    color: white;
+    font-size: 30px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    width: 40px; height: 40px;
+    line-height: 35px;
+    text-align: center;
+  }
+
+  #imageModal button:hover {
+    background: rgba(255,255,255,0.4);
+  }
+
+  /* انیمیشن باز شدن */
+  @keyframes pop {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+  }
+</style>
+
+<!-- بخش نمایش عکس -->
+<div id="imageModal">
+  <button onclick="closeModal()">×</button>
+  <img id="modalImage" src="">
+</div>
+
+<script>
+  const modal = document.getElementById("imageModal");
+  const modalImage = document.getElementById("modalImage");
+
+  // وقتی روی عکس کلیک میشه
+  document.querySelectorAll(".gallery-container img").forEach(img => {
+    img.addEventListener("click", () => {
+      modal.style.display = "flex";
+      modalImage.src = img.src;
+    });
+  });
+
+  // بستن پاپ‌آپ
+  function closeModal() {
+    modal.style.display = "none";
+  }
+
+  // بستن با کلیک بیرون از عکس
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) {
+      closeModal();
+    }
+  });
+</script>
 </body>
   <!-- Modal popup for gallery -->
 <div id="imageModal" class="hidden fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center z-50">
