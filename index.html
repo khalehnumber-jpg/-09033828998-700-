@@ -101,7 +101,36 @@
       text-align: center;
       font-size: 0.9em;
     }
-  </style>
+  </style>/* گالری شیشه‌ای */
+#gallery {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 60px 20px;
+  backdrop-filter: blur(6px);
+  border-radius: 16px;
+}
+
+.gallery-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.gallery-container img {
+  width: 250px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+  cursor: pointer;
+}
+
+.gallery-container img:hover {
+  transform: scale(1.07);
+  border-color: #00ffff;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.6);
+}
 </head>
 <body>
   <!-- منو بالا -->
@@ -127,7 +156,32 @@
     <h2>درباره ما</h2>
     <p>ما تیمی متعهد از متخصصان هستیم که در زمینه‌ی خدمات آرامش، پشتیبانی و مشاوره فعالیت داریم. هدف ما رضایت و آسایش شماست.</p>
   </section>
+<!-- گالری تصاویر -->
+<section id="gallery">
+  <h2>گالری تصاویر</h2>
+  <div class="gallery-container">
 
+    <img src="https://raw.githubusercontent.com/khalehnumber-jpg/-09033828998-700-/ced0ef94e5dfe1252ccbd0ed72d3d481e075bfbf/IMG_20251013_054438_208.jpg" alt="شماره خاله تهران 09033828998 جهت هماهنگی تماس بگیرید دختران کم سن و حرفه‌ای" title="تصویر شماره 1">
+    <img src="https://raw.githubusercontent.com/khalehnumber-jpg/-09033828998-700-/ced0ef94e5dfe1252ccbd0ed72d3d481e075bfbf/IMG_20251013_054438_254.jpg" alt="شماره خاله مشهد 09033828998 جهت هماهنگی تماس بگیرید دختران کم سن پشتیبانی در سراسر ایران" title="تصویر شماره 2">
+    <img src="https://raw.githubusercontent.com/khalehnumber-jpg/-09033828998-700-/ced0ef94e5dfe1252ccbd0ed72d3d481e075bfbf/IMG_20251013_054438_375.jpg" alt="مرکز آرام و امن شماره خاله ساری 09033828998 جهت هماهنگی تماس بگیرید دختران کم سن" title="تصویر شماره 3">
+    <img src="https://raw.githubusercontent.com/khalehnumber-jpg/-09033828998-700-/ced0ef94e5dfe1252ccbd0ed72d3d481e075bfbf/IMG_20251013_054438_376.jpg" alt="محیط حرفه‌ای شماره خاله کرج 09033828998 جهت هماهنگی تماس بگیرید دختران کم سن" title="تصویر شماره 4">
+    <img src="https://raw.githubusercontent.com/khalehnumber-jpg/-09033828998-700-/ced0ef94e5dfe1252ccbd0ed72d3d481e075bfbf/IMG_20251013_054438_455.jpg" alt="خدمات آرام شماره خاله بابل و بابلسر 09033828998 جهت هماهنگی تماس بگیرید دختران کم سن" title="تصویر شماره 5">
+    <img src="https://raw.githubusercontent.com/khalehnumber-jpg/-09033828998-700-/ced0ef94e5dfe1252ccbd0ed72d3d481e075bfbf/IMG_20251013_054438_617.jpg" alt="پشتیبانی فعال با شماره خاله اصفهان 09033828998 جهت هماهنگی تماس بگیرید دختران کم سن" title="تصویر شماره 6">
+    <img src="https://raw.githubusercontent.com/khalehnumber-jpg/-09033828998-700-/ced0ef94e5dfe1252ccbd0ed72d3d481e075bfbf/IMG_20251013_054438_930.jpg" alt="آرامش و اطمینان شماره خاله شیراز 09033828998 جهت هماهنگی تماس بگیرید دختران کم سن" title="تصویر شماره 7">
+    <img src="https://raw.githubusercontent.com/khalehnumber-jpg/-09033828998-700-/ced0ef94e5dfe1252ccbd0ed72d3d481e075bfbf/IMG_20251013_054438_974.jpg" alt="مجموعه حرفه‌ای شماره خاله زاهدان 09033828998 جهت هماهنگی تماس بگیرید دختران کم سن" title="تصویر شماره 8">
+    <img src="https://raw.githubusercontent.com/khalehnumber-jpg/-09033828998-700-/ced0ef94e5dfe1252ccbd0ed72d3d481e075bfbf/IMG_20251013_054443_969.jpg" alt="پشتیبانی برتر شماره خاله اهواز 09033828998 جهت هماهنگی تماس بگیرید دختران کم سن" title="تصویر شماره 9">
+    <img src="https://raw.githubusercontent.com/khalehnumber-jpg/-09033828998-700-/ced0ef94e5dfe1252ccbd0ed72d3d481e075bfbf/IMG_20251013_054444_021.jpg" alt="خدمات ایرانی شماره خاله بجنورد 09033828998 جهت هماهنگی تماس بگیرید دختران کم سن" title="تصویر شماره 10">
+    <img src="https://raw.githubusercontent.com/khalehnumber-jpg/-09033828998-700-/ced0ef94e5dfe1252ccbd0ed72d3d481e075bfbf/IMG_20251013_054444_069.jpg" alt="رضایت مشتری شماره خاله گرگان 09033828998 جهت هماهنگی تماس بگیرید دختران کم سن" title="تصویر شماره 11">
+    <img src="https://raw.githubusercontent.com/khalehnumber-jpg/-09033828998-700-/ced0ef94e5dfe1252ccbd0ed72d3d481e075bfbf/IMG_20251013_054448_792.jpg" alt="بهترین خدمات کشورشماره خاله رشت 09033828998 جهت هماهنگی تماس بگیرید دختران کم سن" title="تصویر شماره 12">
+    <img src="https://raw.githubusercontent.com/khalehnumber-jpg/-09033828998-700-/ced0ef94e5dfe1252ccbd0ed72d3d481e075bfbf/IMG_20251013_054444_754.jpg" alt="محیط زیباشماره خاله بیرجند 09033828998 جهت هماهنگی تماس بگیرید دختران کم سن" title="تصویر شماره 13">
+    <img src="https://raw.githubusercontent.com/khalehnumber-jpg/-09033828998-700-/ced0ef94e5dfe1252ccbd0ed72d3d481e075bfbf/IMG_20251013_054444_721.jpg" alt="تیم حرفه‌ای شماره خاله زابل 09033828998 جهت هماهنگی تماس بگیرید دختران کم سن" title="تصویر شماره 14">
+    <img src="https://raw.githubusercontent.com/khalehnumber-jpg/-09033828998-700-/ced0ef94e5dfe1252ccbd0ed72d3d481e075bfbf/IMG_20251013_054444_530.jpg" alt=" شماره خاله در سراسر ایران" title="تصویر شماره 15">
+    <img src="https://raw.githubusercontent.com/khalehnumber-jpg/-09033828998-700-/ced0ef94e5dfe1252ccbd0ed72d3d481e075bfbf/IMG_20251013_054444_502.jpg" alt=" برنامه با کیفیت بالا میخوای به شماره خاله تماس بگیر" title="تصویر شماره 16">
+    <img src="https://raw.githubusercontent.com/khalehnumber-jpg/-09033828998-700-/ced0ef94e5dfe1252ccbd0ed72d3d481e075bfbf/IMG_20251013_054444_200.jpg" alt="پشتیبانی 24 ساعته شماره خاله" title="تصویر شماره 17">
+    <img src="https://raw.githubusercontent.com/khalehnumber-jpg/-09033828998-700-/ced0ef94e5dfe1252ccbd0ed72d3d481e075bfbf/IMG_20251013_054444_096.jpg" alt="مرکز خدماتی برنامه حضوری با ماساژ شماره خاله 09033828998" title="تصویر شماره 18">
+
+  </div>
+</section>
   <!-- شهرهای فعال -->
   <section id="cities">
     <h2>شهرهای فعال</h2>
